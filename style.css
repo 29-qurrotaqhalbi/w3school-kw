@@ -294,3 +294,105 @@ code {
     font-weight: 600;
     font-size: 17px;
 }
+
+.footer {
+  min-height: 50vh;
+  padding-bottom: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #282a35;
+}
+
+.footer .footer-title {
+  width: fit-content;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffe783;
+}
+
+.footer .footer-title p {
+  cursor: pointer;
+}
+
+.footer .footer-title p:hover {
+  text-decoration: underline;
+}
+
+.footer .footer-title img {
+  width: 48px;
+  height: auto;
+  cursor: pointer;
+}
+
+.footer .footer-title img:hover {
+  fill: #ffe783;
+}
+
+.footer .footer-tags {
+  margin-top: 2.5rem;
+  display: flex;
+  align-items: center;
+  width: 70%;
+  margin-inline: auto;
+  justify-content: space-evenly;
+}
+
+.footer .footer-tag {
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.footer .footer-tag h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.footer .footer-tag p {
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.footer .footer-tag p:hover {
+  color: #ffe783;
+}
+.footer .footer-sosmed {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 4rem;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.footer .footer-text {
+  width: 80%;
+  text-align: center;
+  margin-top: 1rem;
+  color: white;
+  font-weight: 600;
+  margin-inline: auto;
+  font-size: 12px;
+}
+
+.footer .footer-copyright {
+  width: 80%;
+  text-align: center;
+  margin-top: 1rem;
+  color: white;
+  font-weight: 600;
+  margin-inline: auto;
+  font-size: 12px;
+}
